@@ -8,15 +8,12 @@ public class Expense {
         this.amount =amount;
         this.category =category;
     }
-    
     public String getName(){
     	return name;
     	}
-    
     public double getAmount(){
     	return amount;
     	}
-    
     public String getCategory(){
     	return category;
     	}
