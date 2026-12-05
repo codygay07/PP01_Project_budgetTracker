@@ -57,8 +57,9 @@ The expense categories is an array of: Housing, Utilities, Groceries, Transporta
 ## My Reflection
 
 One of the biggest things I learned from this project was how to use classes and objects together instead of putting everything into one class. I also got more comfortable working with arrays involving objects, methods, and encapsulation.
+I learned how each class can have its own responsibilities and how they can work together to make the program function correctly. This helped me understand how to organize code and make it manageable.
 
-One challenge I had was using objects/classes to work correctly. I had some practice from the Labs, but this project pushed me to test these skills in different classes, and have them interact with each other. Another challenge was learning how to connect Eclipse to GitHub and committing my code to save my progress.
+One challenge I had was using objects/classes to work correctly. I had some practice from the Labs, but this project pushed me to test these skills in different classes and have them interact with each other. Another challenge was learning how to connect Eclipse to GitHub and committing my code to save my progress. At first, I had to figure out how all the different parts would work together, but after practicing, I became more comfortable using GitHub.
 
 This project helped me understand how these concepts will help me get better at coding for the future. Additionally, this project helped me learn how to edit a README.md file to learn the tricks for:
 
@@ -73,6 +74,8 @@ This project helped me understand how these concepts will help me get better at 
 2.
 3.
 ---
-If I had more time, I would add the ability to edit and delete expenses, easier to read menu, and also add a budgeting goal feature in the code.
+Learning how to use these formatting options will help me make future projects easier to read and understand. It also helped me show my code so other people can understand how my program works.
 
-Overall, this project gave me more practice with Java and helped me understand how code a useful program.
+If I had more time, I would add the ability to edit and delete expenses, easier to read menu, and also add a budgeting goal feature in the code. I think these features would make the program more useful and give users more features to use when budgeting. I would also like to improve the overall layout of the program to make it easier for the users that may not be as technical.
+
+Overall, this project gave me more practice with Java and helped me understand how code a useful program. It also helped me be more confident in using what we learned in class and applying them to a larger project. I feel like I have a better understanding of how to build a program using the PP01 concepts and how to improve my coding skills.
